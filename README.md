@@ -1,47 +1,55 @@
-# Multi-Asset Portfolio Analysis
+# Multi-Asset Portfolio Construction and Optimisation
 
-A Python analysis comparing four monthly-rebalanced portfolio allocations across Indian equity, government securities and gold from December 2014 to December 2025.
-
-![Growth of Rs 100](outputs/charts/growth_of_100.png)
+A Python and Excel research project comparing portfolio construction methods across Indian equity, government securities and gold.
 
 ## Assets
 
-- Equity: NIFTY 50 Total Returns Index
-- Government securities: NIFTY Composite G-Sec Total Returns Index
-- Gold: Nippon India ETF Gold BeES NAV, adjusted for the December 2019 unit split
+- **Equity:** NIFTY 50 Total Returns Index
+- **Government securities:** NIFTY Composite G-Sec Total Returns Index
+- **Gold:** Nippon India ETF Gold BeES NAV adjusted for the December 2019 split
 
-## Portfolios compared
+Month-end data covers December 2014 to December 2025, producing 132 monthly returns.
 
-1. Equal weight: 33.3% Equity / 33.3% G-Sec / 33.3% Gold
-2. Growth: 60% Equity / 30% G-Sec / 10% Gold
-3. Balanced: 40% Equity / 40% G-Sec / 20% Gold
-4. Simplified risk parity using inverse-volatility weights: 15.32% Equity / 66.66% G-Sec / 18.02% Gold
+## What the project does
 
-## Key results
+1. Prepares and validates month-end asset data.
+2. Analyses return, volatility, correlation, Sharpe ratio, drawdown, VaR, Expected Shortfall and stress scenarios.
+3. Builds constrained Mean-Variance portfolios and an efficient frontier.
+4. Builds full equal-risk-contribution Risk Parity portfolios.
+5. Builds a Black-Litterman portfolio from a strategic 60/30/10 reference and an illustrative investor view.
+6. Backtests three models with monthly, quarterly and annual rebalancing using rolling 36-month estimation windows, drifted weights, turnover and transaction costs.
+7. Tests sensitivity to transaction costs, estimation windows and covariance shrinkage, and attributes portfolio risk by asset.
 
-| Portfolio | Final value of Rs 100 | CAGR | Volatility | Sharpe ratio | Maximum drawdown |
-|---|---:|---:|---:|---:|---:|
-| Equal weight | 348.69 | 12.02% | 6.51% | 0.86 | -6.34% |
-| Growth 60/30/10 | 333.14 | 11.56% | 9.46% | 0.57 | -15.88% |
-| Balanced 40/40/20 | 326.41 | 11.35% | 6.68% | 0.75 | -8.86% |
-| Risk parity | 279.58 | 9.80% | 4.15% | 0.84 | -3.30% |
+## Key findings
 
-The Sharpe ratio assumes a 6% annual risk-free rate.
+- Risk Parity with annual rebalancing had the highest Sharpe ratio among the nine model strategies: **1.03**.
+- Black-Litterman with quarterly rebalancing had the highest model net CAGR: **11.93%**, with higher volatility and drawdown.
+- The strategic 60/30/10 benchmark grew faster but had about **10% volatility** and roughly **15% maximum drawdown**.
+- Even at triple transaction costs, Risk Parity annual Sharpe remained about **1.02**.
+- A 60/30/10 capital allocation produced about **98.5% of portfolio risk from Equity**, showing why capital weights and risk weights must be analysed separately.
 
-## Risk analysis
+![Backtest growth and drawdown](outputs/charts/backtest_growth_drawdown.png)
 
-The notebook also calculates asset correlations, monthly 95% Value at Risk, Expected Shortfall and three hypothetical stress scenarios: an equity crash, rising interest rates and a broad market fall.
+## Main files
+
+- `multi_asset_portfolio_complete.ipynb` — complete single-notebook workflow
+- `multi_asset_portfolio_dashboard.xlsx` — nine-sheet Excel dashboard
+- `multi_asset_portfolio_research_report.pdf` — research report
+- `data/` — input data
+- `outputs/` — generated tables and charts
 
 ## How to run
 
-1. Open `multi_asset_portfolio_analysis.ipynb` in Jupyter or VS Code.
-2. Select a Python environment with `pandas`, `numpy` and `matplotlib` installed.
-3. Run all cells from top to bottom.
+```bash
+pip install -r requirements.txt
+```
 
-Input files are in `data/`. Generated tables and charts are saved in `outputs/`.
+Open `multi_asset_portfolio_complete.ipynb` in Jupyter or VS Code and run all cells from the top.
 
-## Limitations
+## Assumptions and limitations
 
-Results are historical and do not predict future returns. They exclude transaction costs, taxes, slippage and tracking error, assume monthly rebalancing, use a fixed 6% risk-free rate for Sharpe ratios, and use simplified inverse-volatility risk parity rather than full risk-contribution optimisation.
-
-This project is for education and portfolio research, not investment advice.
+- Constraints: Equity 0-70%, G-Sec 0-70%, Gold 0-20%.
+- Risk-free rate: 6% per annum.
+- Transaction costs: Equity 10 bps, G-Sec 5 bps, Gold 10 bps on traded weight.
+- Black-Litterman uses a strategic reference portfolio, not a true market portfolio, and an illustrative view.
+- Historical results exclude taxes, tracking error and market impact and are not investment advice.

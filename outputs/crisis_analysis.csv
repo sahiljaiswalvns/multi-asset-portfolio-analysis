@@ -1,0 +1,21 @@
+Crisis window,Model,Cumulative return (%),Maximum drawdown in window (%)
+COVID crash (Jan-Mar 2020),Mean-Variance,-6.0604994845545495,-6.458263114467499
+COVID crash (Jan-Mar 2020),Risk Parity,-1.9816495626073016,-3.418765962411441
+COVID crash (Jan-Mar 2020),Black-Litterman,-9.617325771345886,-9.511502663717996
+COVID crash (Jan-Mar 2020),Equal Weight Benchmark,-4.57958042826071,-5.585484382992534
+COVID crash (Jan-Mar 2020),Strategic Benchmark,-15.100357156387389,-14.702382293235894
+COVID year (2020),Mean-Variance,6.763980741993136,-6.458263114467499
+COVID year (2020),Risk Parity,13.81487604249525,-3.418765962411441
+COVID year (2020),Black-Litterman,23.040732851839273,-9.511502663717996
+COVID year (2020),Equal Weight Benchmark,21.045745907006697,-5.585484382992534
+COVID year (2020),Strategic Benchmark,19.020728864221926,-14.702382293235894
+Inflation/rate shock (2022),Mean-Variance,7.6189689394738025,-3.370520639760144
+Inflation/rate shock (2022),Risk Parity,4.51664092384132,-3.1970532987651734
+Inflation/rate shock (2022),Black-Litterman,4.744243413868299,-4.76942834206212
+Inflation/rate shock (2022),Equal Weight Benchmark,7.313468140651769,-4.559170255644229
+Inflation/rate shock (2022),Strategic Benchmark,5.510247965958293,-6.3646250646548275
+Worst 12 months for Strategic Quarterly,Mean-Variance,0.9861455448219258,-6.4582631144674885
+Worst 12 months for Strategic Quarterly,Risk Parity,8.866089134843925,-3.418765962411452
+Worst 12 months for Strategic Quarterly,Black-Litterman,-1.422764507686447,-9.617325771345897
+Worst 12 months for Strategic Quarterly,Equal Weight Benchmark,7.443567535981965,-5.585484382992534
+Worst 12 months for Strategic Quarterly,Strategic Benchmark,-7.91921666272083,-15.100357156387378

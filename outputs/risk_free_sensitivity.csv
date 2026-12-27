@@ -1,0 +1,52 @@
+Risk-free rate (%),Model,Rebalancing,Sharpe ratio
+4.0,Black-Litterman,Annual,0.9761896115719111
+4.0,Black-Litterman,Monthly,0.9486454157311777
+4.0,Black-Litterman,Quarterly,0.9879308616572048
+4.0,Equal Weight Benchmark,Annual,1.368594629814412
+4.0,Equal Weight Benchmark,Buy and hold,1.3692249342806122
+4.0,Equal Weight Benchmark,Monthly,1.3541464640787677
+4.0,Equal Weight Benchmark,Quarterly,1.3801119978892642
+4.0,Mean-Variance,Annual,1.1164104417380518
+4.0,Mean-Variance,Monthly,0.9906055650410863
+4.0,Mean-Variance,Quarterly,0.9537070299636621
+4.0,Risk Parity,Annual,1.3843845176441771
+4.0,Risk Parity,Monthly,1.3521327740153513
+4.0,Risk Parity,Quarterly,1.3715769618309128
+4.0,Strategic Benchmark,Annual,0.8481174846831957
+4.0,Strategic Benchmark,Buy and hold,0.8525260262771109
+4.0,Strategic Benchmark,Monthly,0.8444345686824168
+4.0,Strategic Benchmark,Quarterly,0.8641508088833718
+6.0,Black-Litterman,Annual,0.7001503086695687
+6.0,Black-Litterman,Monthly,0.7070570617162404
+6.0,Black-Litterman,Quarterly,0.7418592255799937
+6.0,Equal Weight Benchmark,Annual,1.086111783544843
+6.0,Equal Weight Benchmark,Buy and hold,1.096553230882455
+6.0,Equal Weight Benchmark,Monthly,1.0769366476064692
+6.0,Equal Weight Benchmark,Quarterly,1.1008032657371067
+6.0,Mean-Variance,Annual,0.8205355281398431
+6.0,Mean-Variance,Monthly,0.6887788239974684
+6.0,Mean-Variance,Quarterly,0.65395765233286
+6.0,Risk Parity,Annual,0.9737257461995307
+6.0,Risk Parity,Monthly,0.9293493942976889
+6.0,Risk Parity,Quarterly,0.9471617032890804
+6.0,Strategic Benchmark,Annual,0.6515708209581901
+6.0,Strategic Benchmark,Buy and hold,0.6599244619672471
+6.0,Strategic Benchmark,Monthly,0.6538909656643958
+6.0,Strategic Benchmark,Quarterly,0.6714875645008613
+8.0,Black-Litterman,Annual,0.42884462665767425
+8.0,Black-Litterman,Monthly,0.4696115513740342
+8.0,Black-Litterman,Quarterly,0.5000073141029925
+8.0,Equal Weight Benchmark,Annual,0.8084730543565571
+8.0,Equal Weight Benchmark,Buy and hold,0.8285573995716011
+8.0,Equal Weight Benchmark,Monthly,0.8044805244107941
+8.0,Equal Weight Benchmark,Quarterly,0.8262842198198391
+8.0,Mean-Variance,Annual,0.5297343835927882
+8.0,Mean-Variance,Monthly,0.3921279160749964
+8.0,Mean-Variance,Quarterly,0.35934848445093553
+8.0,Risk Parity,Annual,0.5701090985355102
+8.0,Risk Parity,Monthly,0.5138160554884181
+8.0,Risk Parity,Quarterly,0.530024469698533
+8.0,Strategic Benchmark,Annual,0.45839460985922154
+8.0,Strategic Benchmark,Buy and hold,0.4706256983048429
+8.0,Strategic Benchmark,Monthly,0.4666148726360894
+8.0,Strategic Benchmark,Quarterly,0.4821281784778005

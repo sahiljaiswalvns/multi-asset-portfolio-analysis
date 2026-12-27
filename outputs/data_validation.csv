@@ -1,0 +1,4 @@
+Asset,Rows,Start,End,Missing dates,Missing values,Duplicate dates,Non-positive values,Dates sorted,Largest absolute daily move (%)
+Equity,2748,2014-12-01,2025-12-31,0,0,0,0,True,12.914574988982608
+GSec,2802,2014-12-01,2025-12-31,0,0,0,0,True,2.0275698638846484
+Gold,2735,2014-12-01,2025-12-31,0,0,0,0,True,6.35185010983903
